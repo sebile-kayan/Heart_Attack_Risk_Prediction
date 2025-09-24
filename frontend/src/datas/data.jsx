@@ -1,0 +1,67 @@
+const data = [
+  {
+    id: 1,
+    title: "Kalp Krizi Nedir?",
+    date: "22 May 2025",
+    image: "../public/kk1.jpg",
+    content: `Kalp krizi (miyokard enfarktüsü), kalp kasına oksijen taşıyan damarların ani tıkanması sonucu kalp kasının zarar görmesiyle oluşur. En sık neden, koroner arterin bir kan pıhtısı ya da plakla tıkanmasıdır. Bu durum kalp kasının beslenememesine ve işlev kaybına yol açar. Erken müdahale hayat kurtarıcıdır.`,
+    videoUrl: "https://www.youtube.com/embed/F34n0SVip5M",
+  },
+  {
+    id: 2,
+    title: "Kalp Krizinin Belirtileri",
+    date: "22 May 2025",
+    image: "../public/kk2.jpg",
+    content: `Kalp krizi belirtileri genellikle aniden ve şiddetli şekilde ortaya çıkar, ancak bazen belirtiler daha hafif başlayıp zamanla artabilir. En sık rastlanan belirti, göğüs ortasında veya sol tarafında yoğun bir baskı, sıkışma ya da yanma hissidir. Bu ağrı bazen sol kola, boyuna, çeneye veya sırta doğru yayılabilir ve bu yayılım kalp krizinin tipik bir işaretidir. Nefes darlığı, terleme, bulantı, kusma ve baş dönmesi gibi ek belirtiler de sıklıkla görülür. Kadınlarda belirtiler erkeklere göre daha farklı ve sinsi olabilir; örneğin, sırtta ağrı, yorgunluk, mide rahatsızlığı ve nefes darlığı kadınlarda daha belirgin olabilir. Bazı vakalarda hastalar belirtileri önemsemeyebilir ya da başka rahatsızlıklarla karıştırabilir, bu da müdahaleyi geciktirir. Kalp krizinde erken tanı için belirtilerin bilinmesi ve herhangi bir şüphede derhal sağlık kuruluşlarına başvurulması çok önemlidir. Unutulmamalıdır ki, zamanında ve doğru müdahale hayat kurtarır ve kalp kasının daha fazla zarar görmesini engeller.`,
+  },
+  {
+    id: 3,
+    title: "Risk Faktörleri",
+    date: "22 May 2025",
+    image: "../public/kk3.jpg",
+    content: `Kalp krizi gelişiminde pek çok risk faktörü vardır ve bu faktörler bir araya geldiğinde kalp krizi riski önemli ölçüde artar. Bunların başında yüksek tansiyon (hipertansiyon), yüksek kolesterol düzeyi ve diyabet gibi kronik hastalıklar gelir. Bu hastalıklar, damarların yapısını bozarak plak oluşumuna ve damar sertliğine zemin hazırlar. Sigara kullanımı ise damarların daralmasına ve kan pıhtısı oluşma riskinin yükselmesine neden olan en önemli önlenebilir risk faktörüdür. Ayrıca, obezite ve hareketsiz yaşam tarzı kalp hastalıkları riskini arttırır. Ailede erken yaşta kalp hastalığı öyküsü bulunması da genetik yatkınlık nedeniyle önemli bir etkendir. Stres, aşırı alkol tüketimi ve sağlıksız beslenme gibi faktörler de kalp krizine zemin hazırlayabilir. Yaş ilerledikçe, özellikle 50 yaş üzeri bireylerde kalp krizi riski daha da artar. Risk faktörlerinin çoğu yaşam tarzı değişiklikleri ve tıbbi tedavi ile kontrol altına alınabilir. Düzenli sağlık kontrolleri ve farkındalık bu risklerin azaltılması için kritik öneme sahiptir.`,
+  },
+  {
+    id: 4,
+    title: "Kalp Krizinden Korunma Yolları",
+    date: "22 May 2025",
+    image: "../public/kk4.jpg",
+    content: `Kalp krizinden korunmak için atılabilecek en önemli adımlar, sağlıklı yaşam alışkanlıklarının benimsenmesidir. Düzenli ve dengeli beslenme, özellikle doymuş yağ ve trans yağlardan kaçınmak, taze sebze ve meyve tüketimini artırmak kalp sağlığını destekler. Haftada en az 150 dakika orta şiddette egzersiz yapmak, kalp kasının güçlenmesine ve damarların esnek kalmasına yardımcı olur. Sigara kullanımı kalp krizinin en önemli tetikleyicilerinden biridir; sigarayı bırakmak riski önemli ölçüde azaltır. Ayrıca, stres yönetimi, yeterli uyku ve düzenli sağlık kontrolleri kalp hastalıklarının önlenmesinde kritik rol oynar. Kan basıncı, kan şekeri ve kolesterol gibi değerlerin düzenli takibi, erken müdahale için fırsatlar yaratır. Obezite kontrolü ve kilo yönetimi de kalp sağlığını olumlu etkiler. Bu önlemler bireysel olarak uygulanabileceği gibi toplumsal sağlık politikalarıyla desteklendiğinde, kalp krizlerinin görülme sıklığı azalabilir. Kişisel farkındalık ve disiplin, kalp krizinden korunmada en güçlü silahlar arasındadır.`,
+  },
+  {
+    id: 5,
+    title: "Kalp Krizinde İlk Yardım Ne Olmalı?",
+    date: "22 May 2025",
+    image: "../public/kk5.png",
+    content: `Kalp krizi şüphesi durumunda yapılacak ilk yardım, hayat kurtarıcıdır ve zamanla yarışılır. İlk olarak, kişinin rahat bir pozisyona alınması ve panik yapmaması sağlanmalıdır. Eğer kişi bilinci açık ise 112 acil servisi hemen aranmalı ve yardım talep edilmelidir. Bilinci açık hastaya, alerjisi yoksa, doktor önerisiyle aspirin çiğnemesi tavsiye edilir; aspirin kanın pıhtılaşmasını önleyerek damarların açılmasına yardımcı olur. Bilinç kaybı yaşanırsa, kişi sırtüstü yatırılarak solunum ve kalp atışı kontrol edilmeli, gerekiyorsa temel yaşam desteği (CPR) uygulanmalıdır. Çevrede olanların panik yapmadan ve soğukkanlı hareket etmesi çok önemlidir. Hasta kesinlikle yürütülmemeli ve zorla yemek ya da ilaç verilmemelidir. İlk yardımın ardından profesyonel sağlık ekiplerinin müdahalesi beklenmelidir. Doğru ve hızlı ilk yardım, kalp krizinin olumsuz etkilerini azaltır ve hayatta kalma şansını artırır.`,
+  },
+  {
+    id: 6,
+    title: "Tedavi Yöntemleri",
+    date: "22 May 2025",
+    image: "../public/kk6.jpg",
+    content: `Kalp krizinin tedavisinde öncelikli hedef, tıkalı koroner damarın açılması ve kalp kasına oksijenin yeniden ulaşmasını sağlamaktır. Hastanın durumu değerlendirildikten sonra, acil durumlarda trombolitik (pıhtı çözücü) ilaçlar verilir. Daha ileri tedavi için anjiyografi yapılır ve tıkalı damara balon veya stent uygulanarak kan akışı sağlanır. Bazı hastalarda ise bypass ameliyatı gerekebilir; bu ameliyatta, tıkalı damarların yerine vücudun başka yerlerinden alınan damarlar kullanılır. Tedavi planı hastanın genel sağlık durumu, krizin şiddeti ve eşlik eden hastalıklara göre değişir. Tedavi sürecinde ilaçlar (kan sulandırıcılar, beta blokerler, ACE inhibitörleri) düzenli kullanılır. Kalp krizi sonrası yaşam tarzı değişiklikleri zorunludur; sağlıklı beslenme, egzersiz, sigaradan uzak durma ve düzenli kontroller tedavinin tamamlayıcı unsurlarıdır. Erken müdahale ve etkili tedavi ile kalp krizi sonrası yaşam kalitesi önemli ölçüde artırılabilir.`,
+  },
+  {
+    id: 7,
+    title: "Kimler Daha Risk Altında?",
+    date: "22 May 2025",
+    image: "../public/kk7.jpg",
+    content: `Kalp krizi riskini artıran birçok faktör bulunmakla birlikte, bazı gruplar daha yüksek risk altındadır. Özellikle 50 yaş üzerindeki bireyler, yaşın ilerlemesiyle damarların elastikiyetinin azalması ve kronik hastalıkların görülme sıklığının artması nedeniyle risk taşır. Sigara kullananlar, damar iç yüzeyinin zarar görmesi ve pıhtı oluşumu riski yüzünden diğer bireylere göre daha savunmasızdır. Diyabet hastaları, kan damarlarında oluşan yapısal bozukluklar ve yüksek kan şekeri düzeyleri sebebiyle kalp krizi riski altındadır. Yüksek tansiyonu olan kişiler, damar sertliği ve kalp yükünün artması nedeniyle risk faktörü taşır. Ayrıca ailesinde erken yaşta kalp hastalığı bulunan bireylerin genetik yatkınlığı bulunmaktadır. Erkeklerde kalp krizi riski kadınlara göre daha erken yaşlarda başlasa da menopoz sonrası kadınlarda risk artmaktadır. Risk grubundaki kişilerin düzenli sağlık kontrolleri yaptırmaları, yaşam tarzı değişiklikleri yapmaları ve doktor önerilerine uymaları hayati önemdedir.`,
+  },
+  {
+    id: 8,
+    title: "Kalp Krizinde Yapılmaması Gerekenler",
+    date: "22 May 2025",
+    image: "../public/kk8.jpg",
+    content: `Kalp krizi şüphesi taşıyan bir kişiye müdahale ederken yapılmaması gereken davranışlar vardır çünkü yanlış müdahale, durumu daha da kötüleştirebilir. Öncelikle, hasta kesinlikle yürütülmemeli veya hareket ettirilmemelidir; bu, kalp üzerindeki yükü artırarak kriz riskini büyütebilir. Hastaya zorla su içirmek ya da ilaç vermek tehlikelidir, özellikle bilinç durumu net değilse, solunum yolları tıkanabilir. Ağrıyı bastırmak için beklemek ya da ağrı kesici kullanmak doğru değildir; acil tıbbi yardım çağrılmalıdır. Ayrıca, panik yapmak ve aşırı telaş göstermek hastanın psikolojisini olumsuz etkileyerek kalp ritmini bozabilir. Evde tedavi uygulamaya çalışmak, özellikle belirtiler devam ediyorsa, zaman kaybına yol açar ve ölüm riskini artırır. Bu nedenle kalp krizi şüphesinde derhal profesyonel yardım alınmalı, sakin olunmalı ve verilen talimatlara uyulmalıdır.`,
+  },
+  {
+    id: 9,
+    title: "Kalp Krizi Sonrası Yaşam",
+    date: "22 May 2025",
+    image: "../public/kk9.jpg",
+    content: `Kalp krizi sonrası yaşam, tedavi süreci kadar önemlidir çünkü kalp kasında oluşan hasar kişinin günlük yaşamını ve genel sağlığını etkiler. Rehabilitasyon programları, hastaların fiziksel kondisyonlarını yeniden kazanmasına ve kalp sağlığını desteklemesine yardımcı olur. Düzenli egzersiz, dengeli beslenme ve stresten uzak durma, kalp krizi sonrası iyileşme sürecinde temel unsurlardır. Ayrıca, ilaçların düzenli kullanımı ve doktor kontrollerinin aksatılmaması gerekir. Psikolojik destek de kalp krizi sonrası sürecin önemli bir parçasıdır; depresyon ve anksiyete gibi durumlar tedavi edilmezse iyileşme olumsuz etkilenebilir. Hastaların yaşam tarzı değişikliklerini benimsemesi, yeni krizlerin önlenmesinde kritik rol oynar. Kalp krizi geçirmiş bireylerin sigarayı bırakmaları, kilo kontrolü yapmaları ve alkol tüketimini sınırlamaları önerilir. Sonuç olarak, kalp krizi sonrası yaşam kalitesi, alınan önlemler ve takiplerle büyük ölçüde iyileştirilebilir.`,
+  },
+];
+export default data;
